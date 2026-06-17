@@ -111,3 +111,6 @@ Amazon RDS Database
 # Outcome
 
 Successfully designed a production-style AWS multi-tier architecture with scalability, security, and high availability principles.
+## Architecture Diagram
+
+![AWS Multi Tier Architecture](architecture-diagram.png)
